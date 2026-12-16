@@ -77,6 +77,8 @@ Application disponible sur http://localhost:5173.
 **GET : lecture des offres**
 ![Test GET](docs/test_api_get.png)
 
+**GET : lecture des offres par ville**
+![Test GET /stages/ville/Rabat](docs/test_api_get_ville.png)
 **POST : ajout d'une offre**
 ![Test POST](docs/test_api_post.png)
 
@@ -88,6 +90,10 @@ Application disponible sur http://localhost:5173.
 
 **Requête invalide (400) : identifiant incorrect**
 ![Bad request](docs/bad_request.png)
+
+**Requete inexistant**
+![GET /stages/999](docs/introuvable.png)
+
 ### phpMyAdmin
  **Table de stage dans PhP my admin**
  ![Table stages](docs/phpmyadmin.png).
